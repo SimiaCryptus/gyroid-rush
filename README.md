@@ -67,3 +67,9 @@ See [`PLAN.md`](./PLAN.md) for the full mathematical, gameplay, and networking s
     ├── TagGameState.spec.luau      # Bot balancing, jackpot theft, solid-wall LOS & round transitions
     └── Mutators.spec.luau          # All 5 mutators, live Breathing surface adhesion & LowG/HyperSpeed
 ```
+
+## Documentation & Releases
+
+- **Player Guide:** [`COGNOTIK.md`](./COGNOTIK.md)
+- **Repo & Toolchain Guide:** [`TOOLCHAIN.md`](./TOOLCHAIN.md) *(setup, `rojo serve`, Lune tests, `.rbxl` builds, and releasing)*
+- **Latest `.rbxl` Release:** [GitHub Releases](https://github.com/SimiaCryptus/gyroid-rush/releases)
