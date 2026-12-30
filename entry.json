@@ -1,0 +1,15 @@
+{
+  "id": "gyroid-rush",
+  "title": "Gyroid Rush",
+  "description": "Carve at high speed across an endless, looping 3D skatepark of twisting tunnels and arches in multiplayer momentum tag, chaining coin ribbons to build stealable jackpots.",
+  "tags": ["Arcade & Tag", "Obby & Physics", "Multiplayer"],
+  "category": "roblox-game",
+  "status": "playable",
+  "players": "1–6",
+  "readme": "COGNOTIK.md",
+  "author": "SimiaCryptus",
+  "order": 6,
+  "section": "games",
+  "icon": "GR",
+  "launchLabel": "Explore Gyroid Rush"
+}
